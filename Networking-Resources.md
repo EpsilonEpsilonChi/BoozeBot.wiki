@@ -4,3 +4,4 @@
 - http://babaawesam.com/2015/04/22/web-controlled-power-strip-using-arduino-yun-and-yaler/
 - http://asynkronix.se/internet-of-things-with-arduino-yun-and-yaler/
 - http://postscapes.com/internet-of-things-hardware
+- http://www.hell-desk.com/arduino-yun-accessing-yun-internet-noip/
